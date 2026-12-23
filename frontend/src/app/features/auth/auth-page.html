@@ -44,7 +44,7 @@
           @if (showDemo) {
             <details class="demo">
               <summary>חשבונות הדגמה (סביבת פיתוח)</summary>
-              <p class="muted small">לחיצה ממלאת את הטופס. הסיסמה לכל החשבונות היא <bdi>Demo1234</bdi>.</p>
+              <p class="muted small">לחיצה ממלאת את האימייל. הסיסמה היא הערך של <bdi>DEMO_PASSWORD</bdi> בקובץ <bdi>.env</bdi>.</p>
               <div class="demo-list">
                 @for (account of demoAccounts; track account.email) {
                   <button type="button" mat-stroked-button (click)="fillDemo(account.email)">

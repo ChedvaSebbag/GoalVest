@@ -158,14 +158,15 @@ source backend/.venv/bin/activate
 cd backend && python -m scripts.seed    # products, demo investors and agents
 ```
 
-| Role | Email | Password |
-|---|---|---|
-| Investor | `demo.investor1@goalvest.test` | `Demo1234` |
-| Agent (Harel) | `demo.agent.harel@goalvest.test` | `Demo1234` |
-| Agent (Clal) | `demo.agent.clal@goalvest.test` | `Demo1234` |
-| Agent (Migdal) | `demo.agent.migdal@goalvest.test` | `Demo1234` |
+| Role | Email |
+|---|---|
+| Investor | `demo.investor1@goalvest.test` |
+| Agent (Harel) | `demo.agent.harel@goalvest.test` |
+| Agent (Clal) | `demo.agent.clal@goalvest.test` |
+| Agent (Migdal) | `demo.agent.migdal@goalvest.test` |
 
-On `localhost` the login screen offers one-click buttons for these accounts.
+On `localhost` the login screen offers one-click buttons for these accounts
+(email only). The password is the value of `DEMO_PASSWORD` in your `.env`, or a random one printed by the seed script.
 
 ## Using the app
 
