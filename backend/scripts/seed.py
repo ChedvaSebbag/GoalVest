@@ -4,7 +4,10 @@
     python -m scripts.seed
 """
 
+import os
+import secrets
 from decimal import Decimal
+from pathlib import Path
 from uuid import UUID, uuid5
 
 import sqlalchemy as sa
@@ -13,9 +16,12 @@ from app.commands.products import CreateProduct
 from app.commands.register_user import RegisterUser
 from app.infrastructure.tables import rm_users
 from app.reference.institutions import INSTITUTIONS
+from dotenv import load_dotenv
 from goalvest_core import EmailAlreadyExists
 
-PASSWORD = "Demo1234"
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+# הסיסמה לא נשמרת בקוד: נלקחת מ-DEMO_PASSWORD בקובץ .env, ואם אין – נוצרת אקראית.
+PASSWORD = os.environ.get("DEMO_PASSWORD") or secrets.token_urlsafe(12)
 _NAMESPACE = UUID("a1000000-0000-4000-8000-000000000000")
 _TERMS = {
     "HIGH": "אפשר למשוך את הכסף בלי תקופת נעילה מיוחדת, בכפוף לתנאי הגוף.",

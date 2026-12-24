@@ -68,7 +68,7 @@ export class AuthPage {
   ];
 
   protected fillDemo(email: string): void {
-    this.loginForm.setValue({ email, password: 'Demo1234' });
+    this.loginForm.setValue({ email, password: '' });
   }
 
   protected readonly loginForm = this.formBuilder.nonNullable.group({

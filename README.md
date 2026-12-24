@@ -10,7 +10,7 @@ and sends a concrete offer, which the investor accepts or declines.
 Built as the final project of the *Software Engineering in the AI Era* course (Lev Academic Center)
 using **Spec-Driven AI Development**: full specifications, rules and skills first, code second.
 
-**Team:** Chedva Sebbag, Ayelet Sorovsky
+**Developed by:** Chedva Sebbag
 
 > The UI is in Hebrew (RTL). The specification under [`docs/`](docs/00-README.md) is in Hebrew;
 > code, comments and this README are in English.
@@ -158,14 +158,15 @@ source backend/.venv/bin/activate
 cd backend && python -m scripts.seed    # products, demo investors and agents
 ```
 
-| Role | Email | Password |
-|---|---|---|
-| Investor | `demo.investor1@goalvest.test` | `Demo1234` |
-| Agent (Harel) | `demo.agent.harel@goalvest.test` | `Demo1234` |
-| Agent (Clal) | `demo.agent.clal@goalvest.test` | `Demo1234` |
-| Agent (Migdal) | `demo.agent.migdal@goalvest.test` | `Demo1234` |
+| Role | Email |
+|---|---|
+| Investor | `demo.investor1@goalvest.test` |
+| Agent (Harel) | `demo.agent.harel@goalvest.test` |
+| Agent (Clal) | `demo.agent.clal@goalvest.test` |
+| Agent (Migdal) | `demo.agent.migdal@goalvest.test` |
 
-On `localhost` the login screen offers one-click buttons for these accounts.
+On `localhost` the login screen offers one-click buttons for these accounts
+(email only). The password is the value of `DEMO_PASSWORD` in your `.env`, or a random one printed by the seed script.
 
 ## Using the app
 
