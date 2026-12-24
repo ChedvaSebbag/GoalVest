@@ -10,7 +10,7 @@ and sends a concrete offer, which the investor accepts or declines.
 Built as the final project of the *Software Engineering in the AI Era* course (Lev Academic Center)
 using **Spec-Driven AI Development**: full specifications, rules and skills first, code second.
 
-**Team:** Chedva Sebbag, Ayelet Sorovsky
+**Developed by:** Chedva Sebbag
 
 > The UI is in Hebrew (RTL). The specification under [`docs/`](docs/00-README.md) is in Hebrew;
 > code, comments and this README are in English.
